@@ -1,5 +1,6 @@
 package org.netD.netDatawatch.service;
 
+import org.netD.netDatawatch.dto.Login;
 import org.netD.netDatawatch.model.Usuario;
 
 import java.util.List;
@@ -16,4 +17,5 @@ public interface UsuarioService {
     void deleteById(Long id);
     // Verificar si existe un usuario
     boolean existsById(Long id);
+    Usuario findByLogin(Login login);
 }

@@ -1,6 +1,7 @@
 package org.netD.netDatawatch.service.impl;
 
 import lombok.RequiredArgsConstructor;
+import org.netD.netDatawatch.dto.Login;
 import org.netD.netDatawatch.model.Servicio;
 import org.netD.netDatawatch.model.Usuario;
 import org.netD.netDatawatch.repository.ServicioRepository;
@@ -52,5 +53,10 @@ public class UsuarioServiceImpl implements UsuarioService
     public boolean existsById(Long id)
     {
         return usuarioRepository.existsById(id);
+    }
+
+    @Override
+    public Usuario findByLogin(Login login) {
+        return usuarioRepository.findByLo;
     }
 }
