@@ -57,6 +57,6 @@ public class UsuarioServiceImpl implements UsuarioService
 
     @Override
     public Usuario findByLogin(Login login) {
-        return usuarioRepository.findByLo;
+        return null;
     }
 }

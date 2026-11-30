@@ -12,5 +12,4 @@ import lombok.NoArgsConstructor;
 public class Login {
     private String nombre;
     private String pass;
-    private String tipo;
 }
